@@ -1,6 +1,11 @@
-appId: com.scott20201225.marktextpro
-productName: MarkTextPro
+appId: com.scott20201225.marktextpro.person
+productName: MarkTextPro Person
 afterPack: build/afterPack.cjs
+compression: maximum
+publish:
+  provider: github
+  owner: scott20201225
+  repo: marktext-pro-person
 directories:
   buildResources: build
   output: ../../dist
@@ -8,6 +13,12 @@ files:
   - '!**/.vscode/*'
   - '!src/*'
   - '!scripts/*'
+  - '!tsconfig*.json'
+  - '!vitest.config.*'
+  - '!playwright.config.*'
+  - '!GROUP_*/**'
+  - '!patches/**'
+  - '!test/**'
   - '!electron.vite.config.{js,ts,mjs,cjs}'
   - '!{.eslintcache,eslint.config.mjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md}'
   - '!{.env,.env.*,.npmrc,pnpm-lock.yaml}'
@@ -55,6 +66,8 @@ extraResources:
     to: githubDesktop/out
     filter:
       - '**/*'
+      - '!**/*.map'
+      - '!**/*.map'
   - from: src/githubDesktop/upstream/vendor/desktop-trampoline/build/Release
     to: githubDesktop/out/desktop-trampoline
     filter:
@@ -66,7 +79,7 @@ extraResources:
     to: embedded-git
     filter:
       - '**/*'
-  # Draw.io 与 GeoGebra Web 编辑器资源随 MarkTextPro 源码维护，和 GitHub Desktop
+  # Draw.io 与 GeoGebra Web 编辑器资源随 MarkTextPro Person Person 源码维护，和 GitHub Desktop
   # 位于同一 src 层级；发布构建不依赖外部仓库或同级目录。
   - from: src/drawioWebApp/drawio
     to: drawio
@@ -133,9 +146,9 @@ electronLanguages: # Keep Chromium/AppKit locales for the UI languages MarkText 
 asarUnpack:
   - resources/**
 protocols:
-  - name: MarkTextPro GitHub Auth
+  - name: MarkTextPro Person GitHub Auth
     schemes:
-      - marktextpro-github-auth
+      - marktextpro-person-github-auth
 fileAssociations:
   - ext: md
     name: Markdown
@@ -222,14 +235,14 @@ fileAssociations:
     role: Editor
     icon: icons/md.ico
 win:
-  executableName: marktextpro
-  artifactName: 'marktextpro-win-${arch}-${version}.${ext}'
+  executableName: marktextpro-person
+  artifactName: 'marktextpro-person-win-${arch}-${version}.${ext}'
   target:
     - target: 'nsis'
     - target: 'zip'
   icon: static/icon.ico
 nsis:
-  artifactName: 'marktextpro-win-${arch}-${version}-setup.${ext}'
+  artifactName: 'marktextpro-person-win-${arch}-${version}-setup.${ext}'
   shortcutName: ${productName}
   uninstallDisplayName: ${productName}
   createDesktopShortcut: true
@@ -244,27 +257,27 @@ mac:
       to: static/bin
       filter:
         - '**/*'
-  artifactName: 'marktextpro-mac-${arch}-${version}.${ext}'
+  artifactName: 'marktextpro-person-mac-${arch}-${version}.${ext}'
   entitlements: build/mac/entitlements.mac.plist
   entitlementsInherit: build/mac/entitlements.mac.plist
   extendInfo:
     NSCameraUsageDescription: "Application requests access to the device's camera."
-    NSScreenCaptureUsageDescription: "MarkTextPro 需要屏幕录制权限以捕获屏幕画面和支持智能截图与贴图功能。"
-    NSMicrophoneUsageDescription: "MarkTextPro 需要访问麦克风以支持语音与音频录制功能。"
-    NSAudioCaptureUsageDescription: "MarkTextPro 需要访问音频捕获以支持录屏与音频录制功能。"
+    NSScreenCaptureUsageDescription: "MarkTextPro Person Person 需要屏幕录制权限以捕获屏幕画面和支持智能截图与贴图功能。"
+    NSMicrophoneUsageDescription: "MarkTextPro Person Person 需要访问麦克风以支持语音与音频录制功能。"
+    NSAudioCaptureUsageDescription: "MarkTextPro Person Person 需要访问音频捕获以支持录屏与音频录制功能。"
     NSDocumentsFolderUsageDescription: "Application requests access to the user's Documents folder."
     NSDownloadsFolderUsageDescription: "Application requests access to the user's Downloads folder."
     NSDesktopFolderUsageDescription: "Application requests access to the user's Desktop folder."
-    NSLocalNetworkUsageDescription: "MarkTextPro 需要访问本地网络以连接 SSH/SFTP 终端服务器及本地网络服务。"
-    NSAppleEventsUsageDescription: "MarkTextPro 需要 Apple Events 权限以支持自动化和多应用协同。"
-    NSAccessibilityUsageDescription: "MarkTextPro 需要辅助功能权限以支持全局快捷键与跨应用截图贴图协同。"
+    NSLocalNetworkUsageDescription: "MarkTextPro Person Person 需要访问本地网络以连接 SSH/SFTP 终端服务器及本地网络服务。"
+    NSAppleEventsUsageDescription: "MarkTextPro Person Person 需要 Apple Events 权限以支持自动化和多应用协同。"
+    NSAccessibilityUsageDescription: "MarkTextPro Person Person 需要辅助功能权限以支持全局快捷键与跨应用截图贴图协同。"
   icon: static/icon.icns
   notarize: false
   target:
     - dmg
     - zip
 dmg:
-  artifactName: 'marktextpro-mac-${arch}-${version}.${ext}'
+  artifactName: 'marktextpro-person-mac-${arch}-${version}.${ext}'
   contents:
     - x: 410
       y: 240
@@ -274,9 +287,9 @@ dmg:
       y: 240
       type: 'file'
 linux:
-  artifactName: 'marktextpro-linux-${arch}-${version}.${ext}'
-  executableName: 'marktextpro'
-  description: 'MarkTextPro is a fast, open-source Markdown editor focused on speed and usability.'
+  artifactName: 'marktextpro-person-linux-${arch}-${version}.${ext}'
+  executableName: 'marktextpro-person'
+  description: 'MarkTextPro Person (Personal Edition) Person (Personal Edition) is a fast, open-source Markdown editor focused on speed and usability.'
   maintainer: 'ScottCheng'
   category: 'Office;TextEditor;Utility'
   mimeTypes:
@@ -293,8 +306,8 @@ linux:
   icon: 'static/icon.png'
   desktop:
     entry:
-      StartupWMClass: 'marktextpro'
-      Keywords: 'marktextpro;'
+      StartupWMClass: 'marktextpro-person'
+      Keywords: 'marktextpro-person;'
   target:
     - AppImage
     - snap

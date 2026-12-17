@@ -15,7 +15,7 @@ on:
 
 jobs:
   build:
-    name: Build MarkTextPro HarmonyOS HAP
+    name: Build MarkTextPro Person HarmonyOS HAP
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -119,15 +119,15 @@ jobs:
           UNSIGNED_HAP="electron/build/default/outputs/default/electron-default-unsigned.hap"
           SIGNED_HAP="electron/build/default/outputs/default/electron-default-signed.hap"
           if [ -f "$SIGNED_HAP" ]; then
-            cp "$SIGNED_HAP" "release-assets/MarkTextPro-${VERSION}-harmonyos-arm64-signed.hap"
+            cp "$SIGNED_HAP" "release-assets/MarkTextPro-Person-${VERSION}-harmonyos-arm64-signed.hap"
           fi
-          cp "$UNSIGNED_HAP" "release-assets/MarkTextPro-${VERSION}-harmonyos-arm64-unsigned.hap"
+          cp "$UNSIGNED_HAP" "release-assets/MarkTextPro-Person-${VERSION}-harmonyos-arm64-unsigned.hap"
           ls -lh release-assets/
 
       - name: Upload build artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: MarkTextPro-harmonyos-hap
+          name: MarkTextPro-Person-harmonyos-hap
           path: release-assets/*.hap
 
       - name: Publish GitHub Release

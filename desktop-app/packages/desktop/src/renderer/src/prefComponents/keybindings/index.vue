@@ -169,7 +169,7 @@ onUnmounted(() => {
 
 const openKeybindingDocs = (): void => {
   window.electron.shell.openExternal(
-    'https://github.com/scott20201225/marktext-pro/tree/main/packages/website/content/docs/end-user'
+    'https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/tree/main/packages/website/content/docs/end-user'
   )
 }
 

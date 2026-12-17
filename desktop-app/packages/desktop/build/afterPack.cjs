@@ -41,8 +41,8 @@ exports.default = async function (context) {
         if (!entry.endsWith('.m') && !entry.startsWith('.')) {
           const binPath = path.join(staticBinDir, entry)
           const helperId = (entry === 'mac-pin-helper' || entry === 'MarkTextProPinHelper')
-            ? 'com.scott20201225.marktextpro.pinhelper'
-            : `com.scott20201225.marktextpro.${entry}`
+            ? 'com.scott20201225.marktextpro.person.pinhelper'
+            : `com.scott20201225.marktextpro.person.${entry}`
           run(`codesign --force --sign - -i "${helperId}" --entitlements "${entitlementsPath}" "${binPath}"`)
         }
       }
@@ -70,7 +70,7 @@ exports.default = async function (context) {
 
     // 5. Sign main app bundle with permanent stable Designated Requirement
     run(
-      `codesign --force --sign - -r="designated => identifier \\"com.scott20201225.marktextpro\\"" --entitlements "${entitlementsPath}" "${appPath}"`
+      `codesign --force --sign - -r="designated => identifier \\"com.scott20201225.marktextpro.person\\"" --entitlements "${entitlementsPath}" "${appPath}"`
     )
 
     console.log(`[afterPack] Successfully signed ${appPath} with stable Designated Requirement!`)

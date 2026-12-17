@@ -47,8 +47,8 @@ fs.writeFileSync(
     {
       name: pkg.name || 'marktextpro',
       version: pkg.version || '1.4.1',
-      productName: 'MarkTextPro',
-      description: pkg.description || 'MarkTextPro for HarmonyOS PC',
+      productName: 'MarkTextPro Person',
+      description: pkg.description || 'MarkTextPro Person for HarmonyOS PC',
       main: 'main/index.js'
     },
     null,

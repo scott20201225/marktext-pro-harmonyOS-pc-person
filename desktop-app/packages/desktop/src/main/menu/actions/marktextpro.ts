@@ -73,8 +73,8 @@ autoUpdater.on('update-not-available', (_info) => {
       title: isZh() ? '检查更新' : 'Check for Updates',
       message: isZh() ? '当前已是最新版本' : 'Up to Date',
       detail: isZh()
-        ? `MarkTextPro ${app.getVersion()} 目前已是最新版本。`
-        : `MarkTextPro ${app.getVersion()} is currently the newest version.`,
+        ? `MarkTextPro Person ${app.getVersion()} 目前已是最新版本。`
+        : `MarkTextPro Person ${app.getVersion()} is currently the newest version.`,
       buttons: [isZh() ? '确定' : 'OK']
     })
   }
@@ -139,7 +139,7 @@ export const checkUpdates = (browserWindow: BrowserWindow | null): void => {
     runningUpdate = true
     if (!isHarmonyOS() && Notification.isSupported()) {
       new Notification({
-        title: 'MarkTextPro',
+        title: 'MarkTextPro Person',
         body: isZh() ? '正在检查更新…' : 'Checking for updates…'
       }).show()
     }
@@ -152,8 +152,8 @@ export const checkUpdates = (browserWindow: BrowserWindow | null): void => {
           ? MARKTEXTPRO_VERSION
           : app.getVersion()
       void checkHarmonyOSGitHubRelease({
-        appName: 'MarkTextPro',
-        repoSlug: 'scott20201225/marktext-pro-harmonyOS-PC',
+        appName: 'MarkTextPro Person',
+        repoSlug: '__TEMP_KEEP___TEMP_KEEP___TEMP_KEEP_scott20201225/marktext-pro-person-person__-person__-person__-harmonyOS-pc-person',
         currentVersion
       })
         .then((res) => {
@@ -242,7 +242,7 @@ export const checkUpdates = (browserWindow: BrowserWindow | null): void => {
   } else {
     if (!isHarmonyOS() && Notification.isSupported()) {
       new Notification({
-        title: 'MarkTextPro',
+        title: 'MarkTextPro Person',
         body: isZh() ? '正在检查更新…' : 'Checking for updates…'
       }).show()
     }

@@ -7,8 +7,8 @@ import { t } from '../../i18n'
 import { withTopLevelMenuMnemonic } from './mnemonics'
 import { isHarmonyOS } from '../../../ohos/ohosWebViewShim'
 
-const REPO_URL = 'https://github.com/scott20201225/marktext-pro-harmonyOS-PC'
-const DOCS_REPO_URL = 'https://github.com/scott20201225/marktext-pro'
+const REPO_URL = 'https://github.com/__TEMP_KEEP___TEMP_KEEP___TEMP_KEEP_scott20201225/marktext-pro-person-person__-person__-person__-harmonyOS-pc-person'
+const DOCS_REPO_URL = 'https://github.com/__TEMP_KEEP___TEMP_KEEP___TEMP_KEEP_scott20201225/marktext-pro-person-person__-person__-person__'
 const REPO_BRANCH = 'main'
 const END_USER_DOCS_URL = `${DOCS_REPO_URL}/blob/${REPO_BRANCH}/packages/website/content/docs/end-user`
 

@@ -1,6 +1,6 @@
 <p align="center"><img src="./docs/logo.jpg" alt="muya" height="150"></p>
 
-<p align="center"><b>Muya</b> — a standalone Markdown editor for the web, extracted from <a href="https://github.com/scott20201225/marktext-pro">MarkTextPro</a>.</p>
+<p align="center"><b>Muya</b> — a standalone Markdown editor for the web, extracted from <a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__">MarkTextPro</a>.</p>
 
 > Status: Muya is still under active development. APIs may change between minor versions and it is not yet recommended for production use.
 
@@ -282,7 +282,7 @@ No, the two version numbers are independent.
 
 ## Built with Muya
 
-- [MarkTextPro](https://github.com/scott20201225/marktext-pro) — next-generation Markdown editor for macOS, Windows, and Linux.
+- [MarkTextPro](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__) — next-generation Markdown editor for macOS, Windows, and Linux.
 - [MindBox](https://www.mindbox.cc/) — note-taking app with first-class Markdown support.
 
 ## License

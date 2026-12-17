@@ -1,17 +1,17 @@
 [Desktop Entry]
-Name=MarkTextPro
+Name=MarkTextPro Person
 Comment=Next generation markdown editor
-Exec=marktextpro %F
+Exec=marktextpro-person %F
 Terminal=false
 Type=Application
 Icon=marktextpro
 Categories=Office;TextEditor;Utility;
 MimeType=text/markdown;text/x-markdown;text/plain;application/vnd.jgraph.mxfile;application/x-drawio;application/vnd.geogebra.file;application/json;application/x-simple-mind-map;
-Keywords=marktextpro;
-StartupWMClass=marktextpro
+Keywords=marktextpro-person;
+StartupWMClass=marktextpro-person-person
 Actions=NewWindow;
 
 [Desktop Action NewWindow]
 Name=New Window
-Exec=marktextpro --new-window %F
+Exec=marktextpro-person --new-window %F
 Icon=marktextpro

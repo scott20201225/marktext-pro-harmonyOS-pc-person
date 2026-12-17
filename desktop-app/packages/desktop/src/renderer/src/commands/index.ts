@@ -6,7 +6,7 @@ import getCommandDescriptionById from './descriptions'
 import { t } from '../i18n'
 
 const REPO_DOCS_BASE_URL =
-  'https://github.com/scott20201225/marktext-pro/blob/main/packages/website/content/docs/end-user'
+  'https://github.com/__TEMP_KEEP___TEMP_KEEP___TEMP_KEEP_scott20201225/marktext-pro-person-person__-person__-person__/blob/main/packages/website/content/docs/end-user'
 
 export { default as FileEncodingCommand } from './fileEncoding'
 export { default as LineEndingCommand } from './lineEnding'

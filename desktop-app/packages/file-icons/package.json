@@ -25,7 +25,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/scott20201225/marktext-pro.git",
+    "url": "git+https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__.git",
     "directory": "packages/file-icons"
   },
   "keywords": [
@@ -38,9 +38,9 @@
   "author": "ScottCheng",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/scott20201225/marktext-pro/issues"
+    "url": "https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/issues"
   },
-  "homepage": "https://github.com/scott20201225/marktext-pro#readme",
+  "homepage": "https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__#readme",
   "devDependencies": {
     "@babel/core": "^7.16.5",
     "@babel/preset-env": "^7.16.5",

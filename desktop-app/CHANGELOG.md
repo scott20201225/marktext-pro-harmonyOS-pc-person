@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.2] - 2026-12-17
+
+### MarkTextPro Person 首版独立发布 / Initial Person Edition Release
+
+- **完整保留 GeoGebra 与 Draw.io 图形库**：保留全部 GeoGebra 6 大数学建模模式及 Draw.io 完整图形/图标库，仅清理极少使用的冷门 Draw.io 语言资源。
+- **独立应用隔离不串包**：独立配置 `MarkTextPro Person` 应用名、`com.scott20201225.marktextpro.person` 包标识、独立 OAuth 协议（`marktextpro-person-github-auth://oauth`）、独立自动更新链路（`scott20201225/marktext-pro-person-harmonyOS-pc-person`）与安装目录，与标准版并存互不冲突。
+- **安装包无损瘦身**：移除 `@github/copilot-sdk` 运行时依赖并将纯前端渲染依赖迁出打包主进程，启用高压缩率构建；同步移除 Gitee 镜像同步。
+
 All notable changes to **MarkTextPro** are documented in this file.
 
 ## [1.4.1] - 2026-12-12

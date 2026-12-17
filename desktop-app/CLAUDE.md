@@ -10,7 +10,7 @@ MarkTextPro is a WYSIWYG markdown editor built on Electron + Vue 3. It supports 
 
 - **Version**: see `package.json`
 - **License**: MIT
-- **Repository**: https://github.com/scott20201225/marktext-pro
+- **Repository**: https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__
 
 ## Tech Stack
 
@@ -269,7 +269,7 @@ See `packages/website/content/docs/dev/IPC.md` for conventions and examples.
 
 ## Further Reading
 
-`packages/website/content/docs/dev/` contains the deeper developer documentation referenced by this guide. Same files are published as the developer docs section on https://github.com/scott20201225/marktext-pro/tree/main/docs
+`packages/website/content/docs/dev/` contains the deeper developer documentation referenced by this guide. Same files are published as the developer docs section on https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/tree/main/docs
 
 - `ARCHITECTURE.md` — process/module layering beyond the summary above
 - `BUILD.md` — full platform build prerequisites (including the Arch Linux deps added recently)

@@ -1,8 +1,8 @@
-# MarkTextPro 鸿蒙 PC 版
+# MarkTextPro Person Person 鸿蒙 PC 版
 
 [English](./README.md) | 简体中文
 
-**MarkTextPro HarmonyOS PC** 是面向纯血鸿蒙 PC / 2in1 设备的 MarkTextPro 客户端版本，基于 `openharmony-sig/electron` 适配构建并打包为 `.hap` 应用。
+**MarkTextPro Person Person HarmonyOS PC** 是面向纯血鸿蒙 PC / 2in1 设备的 MarkTextPro 客户端版本，基于 `openharmony-sig/electron` 适配构建并打包为 `.hap` 应用。
 
 ## 核心功能
 
@@ -14,7 +14,7 @@
 
 ## 下载与安装
 
-可在 [GitHub Releases](https://github.com/scott20201225/marktext-pro-harmonyOS-PC/releases) 获取最新 `.hap` 安装包：
+可在 [GitHub Releases](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__-harmonyOS-pc-person/releases) 获取最新 `.hap` 安装包：
 
 - **鸿蒙 PC 模拟器**：直接使用 `hdc install -r MarkTextPro-<version>-harmonyos-arm64-unsigned.hap` 安装调试。
 - **鸿蒙 PC 真机（免上架内测）**：在华为开发者后台绑定真机 UDID 生成调试/发布证书，通过 DevEco Studio 自动签名或在 GitHub Actions Secrets 配置签名参数后，使用 `hdc install -r MarkTextPro-<version>-harmonyos-arm64-signed.hap` 安装。

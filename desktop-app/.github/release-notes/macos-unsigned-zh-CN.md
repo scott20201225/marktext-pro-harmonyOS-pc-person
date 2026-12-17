@@ -6,9 +6,9 @@
   由于当前 macOS 安装包采用 Ad-hoc 签名（暂未接入 Apple Developer ID 公证），若系统提示“**已损坏**”或“**无法验证开发者**”，请在终端执行以下命令后重新打开：
 
   ```bash
-  sudo xattr -r -d com.apple.quarantine /Applications/MarkTextPro.app
+  sudo xattr -r -d com.apple.quarantine /Applications/MarkTextPro Person.app
   ```
 
-  > 若未安装在 `/Applications` 目录，可输入 `sudo xattr -r -d com.apple.quarantine `（末尾保留空格），再将 `MarkTextPro.app` 拖入终端回车即可；如仍无“任何来源”选项，可执行 `sudo spctl --master-disable`。
+  > 若未安装在 `/Applications` 目录，可输入 `sudo xattr -r -d com.apple.quarantine `（末尾保留空格），再将 `MarkTextPro Person.app` 拖入终端回车即可；如仍无“任何来源”选项，可执行 `sudo spctl --master-disable`。
 
-  *For macOS users seeing "is damaged and can't be opened" or "unidentified developer", run `sudo xattr -r -d com.apple.quarantine /Applications/MarkTextPro.app` in Terminal (or drag the app after `sudo xattr -r -d com.apple.quarantine ` if placed elsewhere).*
+  *For macOS users seeing "is damaged and can't be opened" or "unidentified developer", run `sudo xattr -r -d com.apple.quarantine /Applications/MarkTextPro Person.app` in Terminal (or drag the app after `sudo xattr -r -d com.apple.quarantine ` if placed elsewhere).*
