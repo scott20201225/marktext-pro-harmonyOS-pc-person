@@ -3,8 +3,8 @@
 <h1 align="center">MarkTextPro</h1>
 
 <div align="center">
-  <a href="https://twitter.com/intent/tweet?via=scott20201225&url=https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/&text=What%20do%20you%20want%20to%20say%20to%20app?&hashtags=happyMarkTextPro">
-    <img src="https://img.shields.io/twitter/url/https/github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__.svg?style=for-the-badge" alt="twitter">
+  <a href="https://twitter.com/intent/tweet?via=scott20201225&url=https://github.com/scott20201225/marktext-pro-person/&text=What%20do%20you%20want%20to%20say%20to%20app?&hashtags=happyMarkTextPro">
+    <img src="https://img.shields.io/twitter/url/https/github.com/scott20201225/marktext-pro-person.svg?style=for-the-badge" alt="twitter">
   </a>
 </div>
 <div align="center">
@@ -18,15 +18,15 @@
 <div align="center">
   <!-- License -->
   <a href="../../LICENSE">
-    <img src="https://img.shields.io/github/license/__TEMP_KEEP_scott20201225/marktext-pro-person-person__.svg" alt="LICENSE">
+    <img src="https://img.shields.io/github/license/scott20201225/marktext-pro-person.svg" alt="LICENSE">
   </a>
   <!-- Downloads total -->
-  <a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/releases">
-    <img src="https://img.shields.io/github/downloads/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/total.svg" alt="total download">
+  <a href="https://github.com/scott20201225/marktext-pro-person/releases">
+    <img src="https://img.shields.io/github/downloads/scott20201225/marktext-pro-person/total.svg" alt="total download">
   </a>
   <!-- Downloads latest release -->
-  <a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/releases/latest">
-    <img src="https://img.shields.io/github/downloads/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/v0.17.1/total.svg" alt="latest download">
+  <a href="https://github.com/scott20201225/marktext-pro-person/releases/latest">
+    <img src="https://img.shields.io/github/downloads/scott20201225/marktext-pro-person/v0.17.1/total.svg" alt="latest download">
   </a>
   <!-- sponsors -->
   <a href="https://opencollective.com/marktextpro">
@@ -36,23 +36,23 @@
 
 <div align="center">
   <h3>
-    <a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__">
+    <a href="https://github.com/scott20201225/marktext-pro-person">
       Website
     </a>
     <span> | </span>
-    <a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__#features">
+    <a href="https://github.com/scott20201225/marktext-pro-person#features">
       功能
     </a>
     <span> | </span>
-    <a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__#download-and-installation">
+    <a href="https://github.com/scott20201225/marktext-pro-person#download-and-installation">
       下載與安裝
     </a>
     <span> | </span>
-    <a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__#development">
+    <a href="https://github.com/scott20201225/marktext-pro-person#development">
       開發
     </a>
     <span> | </span>
-    <a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__#contribution">
+    <a href="https://github.com/scott20201225/marktext-pro-person#contribution">
       貢獻
     </a>
   </h3>
@@ -98,7 +98,7 @@
 <div align="center">
   <sub>這款 Markdown 編輯器由
     <a href="https://github.com/Jocs">Jocs</a> 和
-    <a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/graphs/contributors">
+    <a href="https://github.com/scott20201225/marktext-pro-person/graphs/contributors">
       貢獻者們
     </a>
     用 ❤︎ 構建。</sub>
@@ -137,13 +137,13 @@ MarkTextPro 是一款由社群支持驅動的開源 Markdown 編輯器。如果 
 
 | ![](https://raw.githubusercontent.com/wiki/ryanoasis/nerd-fonts/screenshots/v1.0.x/mac-pass-sm.png)                                                                                                  | ![](https://raw.githubusercontent.com/wiki/ryanoasis/nerd-fonts/screenshots/v1.0.x/windows-pass-sm.png)                                                                                                          | ![](https://raw.githubusercontent.com/wiki/ryanoasis/nerd-fonts/screenshots/v1.0.x/linux-pass-sm.png)                                                                                                                        |
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| [![latest version](https://img.shields.io/github/downloads/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/latest/marktextpro-x64.dmg.svg)](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/releases/download/v0.17.1/marktextpro-x64.dmg) | [![latest version](https://img.shields.io/github/downloads/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/latest/marktextpro-setup.exe.svg)](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/releases/download/v0.17.1/marktextpro-setup.exe) | [![latest version](https://img.shields.io/github/downloads/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/latest/marktextpro-x86_64.AppImage.svg)](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/releases/download/v0.17.1/marktextpro-x86_64.AppImage) |
+| [![latest version](https://img.shields.io/github/downloads/scott20201225/marktext-pro-person/latest/marktextpro-x64.dmg.svg)](https://github.com/scott20201225/marktext-pro-person/releases/download/v0.17.1/marktextpro-x64.dmg) | [![latest version](https://img.shields.io/github/downloads/scott20201225/marktext-pro-person/latest/marktextpro-setup.exe.svg)](https://github.com/scott20201225/marktext-pro-person/releases/download/v0.17.1/marktextpro-setup.exe) | [![latest version](https://img.shields.io/github/downloads/scott20201225/marktext-pro-person/latest/marktextpro-x86_64.AppImage.svg)](https://github.com/scott20201225/marktext-pro-person/releases/download/v0.17.1/marktextpro-x86_64.AppImage) |
 
 想瞭解最新版本的新功能？請參閱 [CHANGELOG](../CHANGELOG.md)。
 
 #### macOS
 
-你可以從[發布頁](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/releases/latest)下載最新的 `marktextpro-%version%.dmg`，或通過 [**homebrew cask**](https://github.com/caskroom/homebrew-cask) 安裝 MarkTextPro。使用 Homebrew-Cask 只需先安裝 [Homebrew](https://brew.sh/)。
+你可以從[發布頁](https://github.com/scott20201225/marktext-pro-person/releases/latest)下載最新的 `marktextpro-%version%.dmg`，或通過 [**homebrew cask**](https://github.com/caskroom/homebrew-cask) 安裝 MarkTextPro。使用 Homebrew-Cask 只需先安裝 [Homebrew](https://brew.sh/)。
 
 ```bash
 brew install --cask marktextpro
@@ -171,7 +171,7 @@ winget install marktextpro
 
 #### 其他
 
-所有 Linux、macOS 和 Windows 的二進位文件均可從[發布頁](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/releases/latest)下載。如果你的系統沒有對應版本，請提交 [issue](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/issues)。
+所有 Linux、macOS 和 Windows 的二進位文件均可從[發布頁](https://github.com/scott20201225/marktext-pro-person/releases/latest)下載。如果你的系統沒有對應版本，請提交 [issue](https://github.com/scott20201225/marktext-pro-person/issues)。
 
 ## 開發
 
@@ -184,14 +184,14 @@ winget install marktextpro
 
 ## 貢獻
 
-MarkTextPro 正在開發中，請在提交 pull request 之前確保閱讀[貢獻指南](../../.github/CONTRIBUTING.md)。想為 MarkTextPro 新增功能？請參閱我們的[路線圖](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/projects)和開放 issue。
+MarkTextPro 正在開發中，請在提交 pull request 之前確保閱讀[貢獻指南](../../.github/CONTRIBUTING.md)。想為 MarkTextPro 新增功能？請參閱我們的[路線圖](https://github.com/scott20201225/marktext-pro-person/projects)和開放 issue。
 
 
 ## 貢獻者
 
-感謝所有已經為 MarkTextPro 做出貢獻的人[[貢獻者](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/graphs/contributors)]。
+感謝所有已經為 MarkTextPro 做出貢獻的人[[貢獻者](https://github.com/scott20201225/marktext-pro-person/graphs/contributors)]。
 
-<a href="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/graphs/contributors"><img src="https://opencollective.com/marktextpro/contributors.svg?width=890" /></a>
+<a href="https://github.com/scott20201225/marktext-pro-person/graphs/contributors"><img src="https://opencollective.com/marktextpro/contributors.svg?width=890" /></a>
 
 ## 許可證
 

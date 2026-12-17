@@ -185,11 +185,11 @@ Reference image: ![marktextpro logo small][img].
 
 Inline image:
 
-![marktextpro logo](https://raw.githubusercontent.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/main/static/icon.png "marktextpro icon")
+![marktextpro logo](https://raw.githubusercontent.com/scott20201225/marktext-pro-person/main/static/icon.png "marktextpro icon")
 
 [wiki]: https://en.wikipedia.org "Wikipedia"
 [example]: https://example.com "Example"
-[img]: https://raw.githubusercontent.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/main/static/logo-96px.png "marktextpro logo 96px"
+[img]: https://raw.githubusercontent.com/scott20201225/marktext-pro-person/main/static/logo-96px.png "marktextpro logo 96px"
 
 # 5. Inline HTML
 

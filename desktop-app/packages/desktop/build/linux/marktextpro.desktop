@@ -8,7 +8,7 @@ Icon=marktextpro
 Categories=Office;TextEditor;Utility;
 MimeType=text/markdown;text/x-markdown;text/plain;application/vnd.jgraph.mxfile;application/x-drawio;application/vnd.geogebra.file;application/json;application/x-simple-mind-map;
 Keywords=marktextpro-person;
-StartupWMClass=marktextpro-person-person
+StartupWMClass=marktextpro-person
 Actions=NewWindow;
 
 [Desktop Action NewWindow]

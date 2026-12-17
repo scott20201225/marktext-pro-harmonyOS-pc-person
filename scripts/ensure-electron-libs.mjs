@@ -25,7 +25,7 @@ if (missing.length === 0) {
 
 const repoSlug =
   process.env.GITHUB_REPOSITORY ||
-  '__TEMP_KEEP_scott20201225/marktext-pro-person-person__-harmonyOS-pc-person'
+  'scott20201225/marktext-pro-harmonyOS-pc-person'
 const tag = process.env.OHOS_ELECTRON_LIBS_TAG || 'electron-runtime-arm64-v1'
 const assetName = 'electron-libs-arm64-v8a.tar.gz'
 const archivePath = path.join(repoRoot, assetName)

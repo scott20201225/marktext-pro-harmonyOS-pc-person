@@ -153,7 +153,7 @@ export const checkUpdates = (browserWindow: BrowserWindow | null): void => {
           : app.getVersion()
       void checkHarmonyOSGitHubRelease({
         appName: 'MarkTextPro Person',
-        repoSlug: '__TEMP_KEEP___TEMP_KEEP___TEMP_KEEP_scott20201225/marktext-pro-person-person__-person__-person__-harmonyOS-pc-person',
+        repoSlug: 'scott20201225/marktext-pro-harmonyOS-pc-person',
         currentVersion
       })
         .then((res) => {

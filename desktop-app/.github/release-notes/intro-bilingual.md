@@ -9,7 +9,7 @@
 
 ### 🔗 Git 仓库与直接下载 / Repositories & Direct Downloads
 
-- **MarkTextPro Person**：[GitHub 仓库](https://github.com/__TEMP_KEEP___TEMP_KEEP___TEMP_KEEP_scott20201225/marktext-pro-person-person__-person__-person__) · [GitHub 直接下载 (Releases)](https://github.com/__TEMP_KEEP___TEMP_KEEP___TEMP_KEEP_scott20201225/marktext-pro-person-person__-person__-person__/releases/latest)
-- **MarkNotePro Person**：[GitHub 仓库](https://github.com/__TEMP_KEEP___TEMP_KEEP___TEMP_KEEP_scott20201225/marknote-pro-person-person__-person__-person__) · [GitHub 直接下载 (Releases)](https://github.com/__TEMP_KEEP___TEMP_KEEP___TEMP_KEEP_scott20201225/marknote-pro-person-person__-person__-person__/releases/latest)
+- **MarkTextPro Person**：[GitHub 仓库](https://github.com/scott20201225/marktext-pro-person) · [GitHub 直接下载 (Releases)](https://github.com/scott20201225/marktext-pro-person/releases/latest)
+- **MarkNotePro Person**：[GitHub 仓库](https://github.com/scott20201225/marknote-pro-person) · [GitHub 直接下载 (Releases)](https://github.com/scott20201225/marknote-pro-person/releases/latest)
 
 > **安全建议 / Security**：建议将个人或项目 Git 仓库设为 **私有（Private）**，勿将 `.kdbx` 密码库上传至公开仓库（请在 `.gitignore` 中排除 `*.kdbx`）。

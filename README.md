@@ -1,8 +1,8 @@
-# MarkTextPro Person Person for HarmonyOS PC
+# MarkTextPro Person for HarmonyOS PC
 
 English | [简体中文](./README-CN.md)
 
-**MarkTextPro Person Person HarmonyOS PC** is the native HarmonyOS PC / 2in1 edition of MarkTextPro, built on top of `openharmony-sig/electron` and bundled as a HarmonyOS `.hap` application.
+**MarkTextPro Person HarmonyOS PC** is the native HarmonyOS PC / 2in1 edition of MarkTextPro, built on top of `openharmony-sig/electron` and bundled as a HarmonyOS `.hap` application.
 
 ## Features
 
@@ -14,7 +14,7 @@ English | [简体中文](./README-CN.md)
 
 ## Releases & Installation
 
-Download the latest `.hap` package from [GitHub Releases](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__-harmonyOS-pc-person/releases).
+Download the latest `.hap` package from [GitHub Releases](https://github.com/scott20201225/marktext-pro-harmonyOS-pc-person/releases).
 
 - **Emulator**: Install unsigned or signed `.hap` via `hdc install -r MarkTextPro-<version>-harmonyos-arm64-unsigned.hap`.
 - **Real HarmonyOS PC**: Sign the `.hap` with your Huawei Developer debug/release certificate & device UDID provisioning profile (or configure signing secrets in GitHub Actions), then install via `hdc install -r MarkTextPro-<version>-harmonyos-arm64-signed.hap`.

@@ -199,4 +199,4 @@ const feature: ShowcaseItem = {
 4. 脚注与引用链接
 5. 任务列表 + 多级列表
 
-[^note]: 脚注适合展示可编辑标签、结构化注释和贴近写作场景的交互。 [repo]: https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__ [release]: https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/releases
+[^note]: 脚注适合展示可编辑标签、结构化注释和贴近写作场景的交互。 [repo]: https://github.com/scott20201225/marktext-pro-person [release]: https://github.com/scott20201225/marktext-pro-person/releases

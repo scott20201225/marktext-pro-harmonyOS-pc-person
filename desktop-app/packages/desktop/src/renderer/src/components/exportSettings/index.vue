@@ -163,7 +163,7 @@
           </div>
           <cur-select
             :description="t('exportSettings.theme.theme')"
-            more="https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/blob/main/packages/website/content/docs/end-user/EXPORT_THEMES.md"
+            more="https://github.com/scott20201225/marktext-pro-person/blob/main/packages/website/content/docs/end-user/EXPORT_THEMES.md"
             :value="theme"
             :options="themeList"
             :on-change="(value: unknown) => onSelectChange('theme', value)"

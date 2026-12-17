@@ -48,7 +48,7 @@ If you fix a bug:
 
 ### Where should I start?
 
-A good way to start is to find an [issue](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/issues) labeled as `bug`, `help wanted` or `feature request`. The `good first issue` issues are good for newcomers. Please discuss the solution for larger issues first and after the final solution is approved by the MarkTextPro members, you can submit/work on the PR. For small changes you can directly open a PR.
+A good way to start is to find an [issue](https://github.com/scott20201225/marktext-pro-person/issues) labeled as `bug`, `help wanted` or `feature request`. The `good first issue` issues are good for newcomers. Please discuss the solution for larger issues first and after the final solution is approved by the MarkTextPro members, you can submit/work on the PR. For small changes you can directly open a PR.
 
 Other ways to help:
 
@@ -77,7 +77,7 @@ If there are conflicts or you want to update your local branch, please do the fo
 
 ### Build Instructions
 
-🔗 [Build Instructions](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/tree/main/docs)
+🔗 [Build Instructions](https://github.com/scott20201225/marktext-pro-person/tree/main/docs)
 
 ### Style Guide
 
@@ -94,4 +94,4 @@ When writing comments, please follow our [Commenting Guidelines](./COMMENTING-GU
 
 ## Developer Documentation
 
-Please [click here](https://github.com/__TEMP_KEEP_scott20201225/marktext-pro-person-person__/tree/main/docs) for more details.
+Please [click here](https://github.com/scott20201225/marktext-pro-person/tree/main/docs) for more details.

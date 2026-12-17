@@ -79,7 +79,7 @@ extraResources:
     to: embedded-git
     filter:
       - '**/*'
-  # Draw.io 与 GeoGebra Web 编辑器资源随 MarkTextPro Person Person 源码维护，和 GitHub Desktop
+  # Draw.io 与 GeoGebra Web 编辑器资源随 MarkTextPro Person 源码维护，和 GitHub Desktop
   # 位于同一 src 层级；发布构建不依赖外部仓库或同级目录。
   - from: src/drawioWebApp/drawio
     to: drawio
@@ -262,15 +262,15 @@ mac:
   entitlementsInherit: build/mac/entitlements.mac.plist
   extendInfo:
     NSCameraUsageDescription: "Application requests access to the device's camera."
-    NSScreenCaptureUsageDescription: "MarkTextPro Person Person 需要屏幕录制权限以捕获屏幕画面和支持智能截图与贴图功能。"
-    NSMicrophoneUsageDescription: "MarkTextPro Person Person 需要访问麦克风以支持语音与音频录制功能。"
-    NSAudioCaptureUsageDescription: "MarkTextPro Person Person 需要访问音频捕获以支持录屏与音频录制功能。"
+    NSScreenCaptureUsageDescription: "MarkTextPro Person 需要屏幕录制权限以捕获屏幕画面和支持智能截图与贴图功能。"
+    NSMicrophoneUsageDescription: "MarkTextPro Person 需要访问麦克风以支持语音与音频录制功能。"
+    NSAudioCaptureUsageDescription: "MarkTextPro Person 需要访问音频捕获以支持录屏与音频录制功能。"
     NSDocumentsFolderUsageDescription: "Application requests access to the user's Documents folder."
     NSDownloadsFolderUsageDescription: "Application requests access to the user's Downloads folder."
     NSDesktopFolderUsageDescription: "Application requests access to the user's Desktop folder."
-    NSLocalNetworkUsageDescription: "MarkTextPro Person Person 需要访问本地网络以连接 SSH/SFTP 终端服务器及本地网络服务。"
-    NSAppleEventsUsageDescription: "MarkTextPro Person Person 需要 Apple Events 权限以支持自动化和多应用协同。"
-    NSAccessibilityUsageDescription: "MarkTextPro Person Person 需要辅助功能权限以支持全局快捷键与跨应用截图贴图协同。"
+    NSLocalNetworkUsageDescription: "MarkTextPro Person 需要访问本地网络以连接 SSH/SFTP 终端服务器及本地网络服务。"
+    NSAppleEventsUsageDescription: "MarkTextPro Person 需要 Apple Events 权限以支持自动化和多应用协同。"
+    NSAccessibilityUsageDescription: "MarkTextPro Person 需要辅助功能权限以支持全局快捷键与跨应用截图贴图协同。"
   icon: static/icon.icns
   notarize: false
   target:
@@ -289,7 +289,7 @@ dmg:
 linux:
   artifactName: 'marktextpro-person-linux-${arch}-${version}.${ext}'
   executableName: 'marktextpro-person'
-  description: 'MarkTextPro Person (Personal Edition) Person (Personal Edition) is a fast, open-source Markdown editor focused on speed and usability.'
+  description: 'MarkTextPro Person (Personal Edition) is a fast, open-source Markdown editor focused on speed and usability.'
   maintainer: 'ScottCheng'
   category: 'Office;TextEditor;Utility'
   mimeTypes:
