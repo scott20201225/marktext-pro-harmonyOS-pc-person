@@ -34,6 +34,7 @@ interface TreeFile {
   isGeoGebra?: boolean
   isMindMap?: boolean
   isKdbx?: boolean
+  isKdbxe?: boolean
   isCodeFile?: boolean
   isPdf?: boolean
 }
@@ -172,6 +173,7 @@ export const addFile = (tree: TreeFolder, file: AddFileInput, sortBy: string = '
     existingFile.isGeoGebra = file.isGeoGebra
     existingFile.isMindMap = file.isMindMap
     existingFile.isKdbx = file.isKdbx
+    existingFile.isKdbxe = file.isKdbxe
     existingFile.isCodeFile = file.isCodeFile
     existingFile.isPdf = file.isPdf
   } else {
@@ -188,6 +190,7 @@ export const addFile = (tree: TreeFolder, file: AddFileInput, sortBy: string = '
       isGeoGebra: file.isGeoGebra,
       isMindMap: file.isMindMap,
       isKdbx: file.isKdbx,
+      isKdbxe: file.isKdbxe,
       isCodeFile: file.isCodeFile,
       isPdf: file.isPdf,
       name: file.name,
