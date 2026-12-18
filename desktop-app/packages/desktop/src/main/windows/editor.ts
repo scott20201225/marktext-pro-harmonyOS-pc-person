@@ -132,7 +132,7 @@ class EditorWindow extends BaseWindow {
     } = preferences.getAll()
 
     // Enable native or custom/frameless window and titlebar
-    const useFrosted = frostedGlass !== false
+    const useFrosted = frostedGlass === true
     if (isOsx) {
       winOptions.trafficLightPosition = { x: 14, y: 13 }
       if (useFrosted) {
@@ -480,9 +480,7 @@ class EditorWindow extends BaseWindow {
       const { browserWindow } = this
       const { menu: appMenu, preferences } = this._accessor
 
-      if (this._openedRootDirectory) {
-        ipcMain.emit('watcher-unwatch-directory', browserWindow, this._openedRootDirectory)
-      }
+      const previousRoot = this._openedRootDirectory
 
       preferences.setItems({ lastOpenedFolder: pathname })
       appMenu.addRecentlyUsedDocument(pathname)
@@ -490,6 +488,15 @@ class EditorWindow extends BaseWindow {
       ;(
         browserWindow as BrowserWindow & { __marknoteWorkspaceRoot?: string }
       ).__marknoteWorkspaceRoot = pathname
+
+      if (forceReload) {
+        ipcMain.emit('watcher-reload-directory', browserWindow, previousRoot, pathname)
+        return
+      }
+
+      if (previousRoot) {
+        ipcMain.emit('watcher-unwatch-directory', browserWindow, previousRoot)
+      }
       ipcMain.emit('watcher-watch-directory', browserWindow, pathname)
       browserWindow!.webContents.send('mt::open-directory', pathname)
     } else {
