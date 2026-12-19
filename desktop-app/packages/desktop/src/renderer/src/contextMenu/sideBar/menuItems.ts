@@ -1,5 +1,10 @@
 import * as contextMenu from './actions'
 import { t } from '../../i18n'
+import {
+  SIDEBAR_MOVE_TO_TRASH_KEYS,
+  SIDEBAR_SHOW_IN_FOLDER_KEYS,
+  pickOsLocaleKey
+} from '@shared/platformTerms'
 import { GEO_GEBRA_MODES } from '../../util/geogebra'
 import { MIND_MAP_STRUCTURES } from '../../util/mindmap'
 import type { GeoGebraMode, MindMapStructure } from '@shared/types/files'
@@ -124,7 +129,7 @@ export const getRENAME = () => ({
 })
 
 export const getDELETE = () => ({
-  label: t('contextMenu.sideBar.moveToTrash'),
+  label: t(pickOsLocaleKey(SIDEBAR_MOVE_TO_TRASH_KEYS)),
   id: 'deleteMenuItem',
   click(_menuItem: unknown, _browserWindow: unknown) {
     contextMenu.remove()
@@ -132,7 +137,7 @@ export const getDELETE = () => ({
 })
 
 export const getShowInFolder = () => ({
-  label: t('contextMenu.sideBar.showInFolder'),
+  label: t(pickOsLocaleKey(SIDEBAR_SHOW_IN_FOLDER_KEYS)),
   id: 'showInFolderMenuItem',
   click(_menuItem: unknown, _browserWindow: unknown) {
     contextMenu.showInFolder()
