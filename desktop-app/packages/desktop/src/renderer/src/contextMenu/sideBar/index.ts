@@ -8,8 +8,8 @@ import {
   getNewDirectory,
   getCOPY,
   getCopyPath,
-  getCUT,
   getPASTE,
+  getMoveTo,
   getRENAME,
   getDELETE,
   getShowInFolder,
@@ -20,7 +20,8 @@ import { popupContextMenu, type ContextMenuItem } from '../popupMenu'
 
 export const showContextMenu = (
   event: { clientX: number; clientY: number },
-  hasPathCache: boolean
+  hasPathCache: boolean,
+  canMoveTo: boolean = true
 ): void => {
   const contextItems: ContextMenuItem[] = [
     getNewFile(),
@@ -31,8 +32,8 @@ export const showContextMenu = (
     getNewDirectory(),
     SEPARATOR,
     getCOPY(),
-    getCUT(),
     getPASTE(),
+    getMoveTo(),
     SEPARATOR,
     getRENAME(),
     getDELETE(),
@@ -48,6 +49,8 @@ export const showContextMenu = (
   for (const item of contextItems) {
     if (item?.id === 'pasteMenuItem') {
       item.enabled = hasPathCache
+    } else if (item?.id === 'moveToMenuItem') {
+      item.enabled = canMoveTo
     }
   }
 
