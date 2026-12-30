@@ -16,6 +16,7 @@ import { registerTerminalHandlers } from '../terminal'
 import { registerClipboardIpcHandlers } from './clipboard'
 import { registerLanShareHandlers } from '../lanShare'
 import { registerMarkShareHandlers } from '../markShare'
+import { registerNoticeHandlers } from './notice'
 import { registerWorkspaceMigrationHandlers } from '../workspaceMigration'
 
 export const registerSandboxIpcHandlers = (): void => {
@@ -36,6 +37,7 @@ export const registerSandboxIpcHandlers = (): void => {
   registerTerminalHandlers()
   registerClipboardIpcHandlers()
   registerLanShareHandlers('marktextpro')
+  registerNoticeHandlers()
   registerMarkShareHandlers('marktextpro')
   registerWorkspaceMigrationHandlers('marktextpro')
 }
